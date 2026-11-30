@@ -48,7 +48,7 @@ int main(int argc, char *argv[]) {
     for (size_t i = 0; i < count; i++)
         printf("tab_malloc[%zu] : adresse = %p, valeur = %d\n",
                i, (void *)((int *)tab_malloc + i), *((int *)tab_malloc + i));
-
+ 
     printf("\n=== Tableau alloue avec calloc ===\n");
     for (size_t i = 0; i < count; i++)
         printf("tab_calloc[%zu] : adresse = %p, valeur = %d\n",
