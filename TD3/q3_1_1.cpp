@@ -7,18 +7,18 @@ struct duck {
     int third = 525;
     char fourth = '7';
     duck operator*(int n) const {
-        duck result;
-        result.first = this->first * n;
-    return result;
+        duck result = *this;
+        result.first *= n;
+        return result;
     }
     duck operator>>(int n) const {
-        duck result;
-        result.second = this->second >> n;
+        duck result = *this;
+        result.second >>= n;
         return result;
     }
     duck operator/(int n) const {
-        duck result;
-        result.third = this->third / n;
+        duck result = *this;
+        result.third /= n;
         return result;
     }
     duck operator+=(int n) {
