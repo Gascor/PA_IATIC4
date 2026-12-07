@@ -11,3 +11,5 @@ string somme(string a, string b) {
 int main(){
     cout << somme(11,11) << somme("v'la", "les flics!");
 }
+
+// Simple.
