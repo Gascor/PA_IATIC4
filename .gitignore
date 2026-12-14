@@ -1,0 +1,17 @@
+# --- Exécutables compilés ---
+# Dans les dossiers TD, les binaires n'ont pas d'extension (q1_1_1, joke, q4_1_1...) :
+# on ignore tout, puis on réautorise les fichiers qui ont une extension (.c, .h, .cpp, .rs, .js, .set...)
+TD*/*
+!TD*/*.*
+!TD*/*/
+# Exception : binaire dont le nom contient un point
+TD2/q2.3.2
+
+# Sorties de compilation classiques
+*.out
+*.o
+*.exe
+*.pdb
+
+# Rust / Cargo
+target/
